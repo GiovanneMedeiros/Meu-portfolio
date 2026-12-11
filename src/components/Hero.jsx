@@ -45,7 +45,7 @@ export default function Hero({ typedText }) {
           </h2>
 
           <p className="hero-description">
-            Estudante de Ciência da Computação (6º semestre) que constrói
+            Estudante de Ciência da Computação (7º semestre) que constrói
             aplicações completas: interfaces responsivas com React e
             TypeScript, APIs com Node.js e C#/.NET e bancos PostgreSQL.
           </p>
