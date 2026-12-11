@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="BimFlow: automações para Revit com agente de IA">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e1b4b"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="560" fill="url(#bg)"/>
+  <g stroke="#334155" stroke-width="1" opacity=".5">
+    <path d="M0 80H900M0 160H900M0 240H900M0 320H900M0 400H900M0 480H900"/>
+    <path d="M100 0V560M200 0V560M300 0V560M400 0V560M500 0V560M600 0V560M700 0V560M800 0V560"/>
+  </g>
+  <text x="60" y="130" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="68" font-weight="700" fill="#f8fafc">BimFlow</text>
+  <text x="60" y="180" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="26" fill="#a5b4fc">Add-in para Revit + agente de IA (MCP)</text>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" fill="#e2e8f0">
+    <rect x="60" y="240" width="360" height="90" rx="14" fill="#1e293b" stroke="#6366f1"/>
+    <text x="84" y="293">Gerar Pranchas</text>
+    <rect x="480" y="240" width="360" height="90" rx="14" fill="#1e293b" stroke="#6366f1"/>
+    <text x="504" y="293">Numerar Ambientes</text>
+    <rect x="60" y="360" width="360" height="90" rx="14" fill="#1e293b" stroke="#6366f1"/>
+    <text x="84" y="413">Verificar Modelo</text>
+    <rect x="480" y="360" width="360" height="90" rx="14" fill="#1e293b" stroke="#6366f1"/>
+    <text x="504" y="413">Exportar Quantitativos</text>
+  </g>
+  <text x="60" y="515" font-family="Consolas,Menlo,monospace" font-size="22" fill="#94a3b8">C# · .NET 8 · Revit API · MCP</text>
+</svg>
