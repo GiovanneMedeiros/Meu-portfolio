@@ -5,8 +5,20 @@ import financeTrackImage from "../../assets/projects/finance track.png";
 import smartlocationImage from "../../assets/projects/smartlocation.png";
 import elisandraImage from "../../assets/projects/site-elisandra.png";
 import medLembreImage from "../../assets/projects/medlembre.png";
+import bimFlowImage from "../../assets/projects/bimflow.svg";
 
 export const projects = [
+  {
+    title: "BimFlow | Automações para Revit com IA",
+    description:
+      "Add-in para Revit 2025/2026 em C# (.NET 8) com quatro ferramentas: gerar pranchas, numerar ambientes, verificar o modelo e exportar quantitativos. Inclui uma ponte TCP local com token para um servidor MCP, que permite a agentes de IA operarem o Revit. Lógica de negócio isolada em um Core com 69 testes unitários e CI com release automática.",
+    technologies: ["C#", ".NET 8", "Revit API", "MCP", "xUnit", "GitHub Actions"],
+    image: bimFlowImage,
+    alt: "Painel do BimFlow com as ferramentas de pranchas, ambientes, verificação e quantitativos",
+    demoLink: "",
+    githubLink: "https://github.com/GiovanneMedeiros/bimflow",
+    category: ["backend", "api"],
+  },
   {
     title: "File Converter Web",
     description:
