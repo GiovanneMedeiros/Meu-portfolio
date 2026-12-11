@@ -4,7 +4,6 @@ import { projects } from "../data/projects.js";
 const STATS = [
   { value: 6, suffix: "º", label: "semestre de Ciência da Computação" },
   { value: projects.length, suffix: "", label: "projetos publicados" },
-  { value: 5, suffix: "+", label: "tecnologias no dia a dia" },
 ];
 
 export default function About() {
@@ -19,12 +18,12 @@ export default function About() {
         <div className="about-grid">
           <p className="section-text">
             Sou Giovanne Medeiros, estudante de Bacharelado em Ciência da
-            Computação (6º semestre), com foco em desenvolvimento web. Tenho
-            experiência prática com JavaScript, HTML, CSS e React, além de
-            rotina de versionamento com Git e GitHub. Estou em constante
-            evolução como desenvolvedor júnior, estudando Python e Node.js e
-            buscando contribuir com times de desenvolvimento enquanto amplio
-            minhas habilidades técnicas.
+            Computação (6º semestre), com foco em desenvolvimento full-stack.
+            Construo interfaces com React e TypeScript, APIs com Node.js e
+            C#/.NET e uso PostgreSQL e Supabase para dados, com versionamento
+            em Git e GitHub, testes e CI. Estou estudando Python e buscando
+            contribuir com um time de desenvolvimento enquanto amplio minhas
+            habilidades técnicas.
           </p>
 
           <ul className="stats">

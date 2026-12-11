@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
 
 const ROLES = [
+  "Desenvolvedor Full-Stack Júnior",
+  "Desenvolvedor Back-End Júnior",
   "Desenvolvedor Front-End Júnior",
-  "Desenvolvedor Web Júnior",
-  "Desenvolvedor JavaScript Júnior",
 ];
 
 export function useTypewriter() {
