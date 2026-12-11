@@ -46,7 +46,7 @@ Principais funcionalidades:
 
 Tecnologias utilizadas:
 
-React • JavaScript • HTML • CSS • REST API
+React • TypeScript • C# • .NET • Node.js • Revit API • REST API
 
 Demo
 https://file-conversion-api.vercel.app

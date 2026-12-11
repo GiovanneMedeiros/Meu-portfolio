@@ -2,17 +2,32 @@ const groups = [
   {
     title: "Front-end",
     icon: "</>",
-    items: ["HTML5", "CSS3", "JavaScript", "React"],
+    items: ["HTML5", "CSS3", "JavaScript", "TypeScript", "React", "Next.js"],
+  },
+  {
+    title: "Back-end",
+    icon: "{}",
+    items: ["C#", ".NET 8", "Node.js", "NestJS", "Express"],
+  },
+  {
+    title: "BIM e automação",
+    icon: "▣",
+    items: ["Revit API", "MCP (agentes de IA)"],
+  },
+  {
+    title: "Dados",
+    icon: "≡",
+    items: ["Supabase", "PostgreSQL", "Prisma", "Redis"],
   },
   {
     title: "Ferramentas",
     icon: "⚙",
-    items: ["Git", "GitHub", "VS Code"],
+    items: ["Git", "GitHub", "GitHub Actions", "xUnit", "VS Code"],
   },
   {
     title: "Estudando atualmente",
     icon: "↻",
-    items: ["Python", "Node.js"],
+    items: ["Python"],
     learning: true,
   },
 ];
