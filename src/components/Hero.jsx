@@ -34,7 +34,7 @@ export default function Hero({ typedText }) {
           </h1>
 
           <h2>
-            <span className="sr-only">Desenvolvedor Front-End Júnior</span>
+            <span className="sr-only">Desenvolvedor Full-Stack Júnior</span>
             <span className="mono prompt" aria-hidden="true">
               ~/dev $
             </span>{" "}
@@ -45,9 +45,9 @@ export default function Hero({ typedText }) {
           </h2>
 
           <p className="hero-description">
-            Estudante de Ciência da Computação (6º semestre) que transforma
-            ideias em interfaces rápidas, responsivas e cheias de vida com
-            JavaScript, HTML, CSS e React.
+            Estudante de Ciência da Computação (6º semestre) que constrói
+            aplicações completas: interfaces responsivas com React e
+            TypeScript, APIs com Node.js e C#/.NET e bancos PostgreSQL.
           </p>
 
           <div className="hero-actions">
@@ -86,30 +86,27 @@ export default function Hero({ typedText }) {
                   {"  "}nome: <span className="t-str">"Giovanne"</span>,
                 </span>
                 <span className="line" style={{ "--i": 2 }}>
-                  {"  "}cargo: <span className="t-str">"Dev Front-End Jr"</span>,
+                  {"  "}cargo: <span className="t-str">"Dev Full-Stack Jr"</span>,
                 </span>
                 <span className="line" style={{ "--i": 3 }}>
                   {"  "}stack: [<span className="t-str">"React"</span>,{" "}
-                  <span className="t-str">"JS"</span>,{" "}
-                  <span className="t-str">"CSS"</span>],
+                  <span className="t-str">"TS"</span>,{" "}
+                  <span className="t-str">"Node"</span>,{" "}
+                  <span className="t-str">"C#"</span>],
                 </span>
                 <span className="line" style={{ "--i": 4 }}>
-                  {"  "}aprendendo: [<span className="t-str">"Python"</span>,{" "}
-                  <span className="t-str">"Node"</span>],
+                  {"  "}aprendendo: [<span className="t-str">"Python"</span>],
                 </span>
                 <span className="line" style={{ "--i": 5 }}>
-                  {"  "}cafe: <span className="t-num">Infinity</span>,
-                </span>
-                <span className="line" style={{ "--i": 6 }}>
                   {"  "}abertoParaOportunidades: <span className="t-bool">true</span>,
                 </span>
-                <span className="line" style={{ "--i": 7 }}>
+                <span className="line" style={{ "--i": 6 }}>
                   {"}"};
                 </span>
-                <span className="line" style={{ "--i": 8 }}>
+                <span className="line" style={{ "--i": 7 }}>
                   <span className="t-comment">// pronto para contribuir 🚀</span>
                 </span>
-                <span className="line" style={{ "--i": 9 }}>
+                <span className="line" style={{ "--i": 8 }}>
                   <span className="t-prompt">$</span> npm run dev
                   <span className="cursor">▍</span>
                 </span>
@@ -118,9 +115,9 @@ export default function Hero({ typedText }) {
           </div>
 
           <span className="float-badge fb-1">&lt;React /&gt;</span>
-          <span className="float-badge fb-2">{"{ JS }"}</span>
+          <span className="float-badge fb-2">{"{ TS }"}</span>
           <span className="float-badge fb-3">git push ✓</span>
-          <span className="float-badge fb-4">.css</span>
+          <span className="float-badge fb-4">C#</span>
         </div>
       </div>
 

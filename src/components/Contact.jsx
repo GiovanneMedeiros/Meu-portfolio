@@ -12,7 +12,7 @@ export default function Contact() {
             <span className="t-prompt">$</span> ./vamos-conversar.sh
           </p>
           <p>
-            Sou desenvolvedor júnior com base sólida em front-end, disciplina
+            Sou desenvolvedor júnior com experiência em front-end e back-end, disciplina
             e vontade de evoluir. Se você procura alguém para somar ao time,
             vamos conversar.
           </p>

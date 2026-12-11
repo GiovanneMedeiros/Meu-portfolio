@@ -29,10 +29,10 @@ export default function ProjectsSection() {
         <p className="section-label">
           <span className="mono">03.</span> Projetos
         </p>
-        <h3 className="section-title">Projetos com foco em interface e experiência</h3>
+        <h3 className="section-title">Projetos de ponta a ponta, do front-end à API</h3>
         <p className="section-text projects-intro">
-          Cada projeto destaca aplicação prática de layout responsivo,
-          organização de código e evolução contínua em desenvolvimento web.
+          Aplicações web com front-end em React, APIs em Node.js e C#,
+          autenticação e banco de dados, além de projetos menores de interface.
         </p>
 
         <div className="project-filters" role="group" aria-label="Filtro de projetos">
