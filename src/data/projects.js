@@ -5,10 +5,20 @@ import financeTrackImage from "../../assets/projects/finance track.png";
 import smartlocationImage from "../../assets/projects/smartlocation.png";
 import elisandraImage from "../../assets/projects/site-elisandra.png";
 import medLembreImage from "../../assets/projects/medlembre.png";
-import fileConversionApiImage from "../../assets/projects/file-conversion-api.svg";
 import bimFlowImage from "../../assets/projects/bimflow.svg";
 
 export const projects = [
+  {
+    title: "FinanceTrack",
+    description:
+      "Controle financeiro pessoal em produção: receitas, despesas, cartões e faturas em um só painel. Login por e-mail e Google, importação de CSV, plano Premium com pagamento integrado, funções de servidor em TypeScript e testes automatizados.",
+    technologies: ["React", "JavaScript", "TypeScript", "Vite", "Tailwind CSS", "Supabase", "PostgreSQL"],
+    image: financeTrackImage,
+    alt: "Página inicial do FinanceTrack com cartões de bancos e resumo de gastos do mês",
+    demoLink: "https://financetrackbr.com.br/",
+    githubLink: "https://github.com/GiovanneMedeiros/finance-track",
+    category: ["frontend", "backend"],
+  },
   {
     title: "MedLembre",
     description:
@@ -19,29 +29,6 @@ export const projects = [
     demoLink: "https://www.medlembre.com.br/",
     githubLink: "https://github.com/GiovanneMedeiros/MedLembre",
     category: ["frontend", "backend", "api"],
-  },
-  {
-    title: "FinanceTrack",
-    description:
-      "Aplicação web de controle financeiro pessoal com dashboard interativo, autenticação segura e sistema de planos FREE e PREMIUM para gerenciar receitas, despesas e acompanhar a saúde financeira.",
-    technologies: ["JavaScript", "TypeScript", "React", "Next.js", "Node.js", "Supabase", "PostgreSQL", "HTML", "CSS"],
-    image: financeTrackImage,
-    alt: "Página inicial do FinanceTrack com cartões de bancos e resumo de gastos do mês",
-    demoLink: "https://finance-track-kappa.vercel.app/",
-    githubLink: "https://github.com/GiovanneMedeiros/finance-track",
-    category: ["frontend", "backend"],
-    inDevelopment: true,
-  },
-  {
-    title: "Sistema de Fidelidade Arara's Açaí",
-    description:
-      "Plataforma de fidelidade para gestão de clientes, pontos e recompensas, com autenticação e painel administrativo completo.",
-    technologies: ["JavaScript (ES6+)", "React", "HTML5", "CSS3", "Supabase", "REST API", "PostgreSQL"],
-    image: ararasAcaiImage,
-    alt: "Painel do sistema de fidelidade Arara's Açaí",
-    demoLink: "https://araras-acai.vercel.app/login",
-    githubLink: "https://github.com/GiovanneMedeiros/Araras-acai",
-    category: ["frontend", "backend"],
   },
   {
     title: "BimFlow | Automações para Revit com IA",
@@ -55,6 +42,29 @@ export const projects = [
     category: ["backend", "api"],
   },
   {
+    title: "Sistema de Fidelidade Arara's Açaí",
+    description:
+      "Plataforma de fidelidade para gestão de clientes, pontos e recompensas, com autenticação e painel administrativo completo.",
+    technologies: ["JavaScript (ES6+)", "React", "HTML5", "CSS3", "Supabase", "REST API", "PostgreSQL"],
+    image: ararasAcaiImage,
+    alt: "Painel do sistema de fidelidade Arara's Açaí",
+    demoLink: "https://www.ararasacai.com/login",
+    githubLink: "",
+    privateCode: true,
+    category: ["frontend", "backend"],
+  },
+  {
+    title: "File Conversion API",
+    description:
+      "Aplicação para converter arquivos, com interface em React e API em Node.js. Usa arquitetura modular, filas assíncronas com Redis, processamento em background e histórico de conversões.",
+    technologies: ["Node.js", "Express", "Redis", "React", "Docker", "REST API"],
+    image: fileConverterWebImage,
+    alt: "Interface web de conversão de arquivos",
+    demoLink: "https://file-conversion-api.vercel.app",
+    githubLink: "https://github.com/GiovanneMedeiros/file-conversion-api",
+    category: ["frontend", "backend", "api"],
+  },
+  {
     title: "Smartlocation",
     description:
       "Aplicação web de geomarketing com mapa interativo e painel de análise regional para identificar oportunidades comerciais com base em fluxo de pessoas, concorrência, acessibilidade e custo estimado.",
@@ -65,28 +75,6 @@ export const projects = [
     githubLink: "https://github.com/GiovanneMedeiros/smartlocation",
     category: ["frontend", "backend"],
     inDevelopment: true,
-  },
-  {
-    title: "File Converter Web",
-    description:
-      "Aplicação web desenvolvida em React que permite converter arquivos diretamente pelo navegador utilizando uma API de conversão. O projeto demonstra integração entre frontend e backend, consumo de APIs REST e interface responsiva.",
-    technologies: ["React", "JavaScript", "HTML5", "CSS3", "REST API"],
-    image: fileConverterWebImage,
-    alt: "Interface web de conversão de arquivos",
-    demoLink: "https://file-conversion-api.vercel.app",
-    githubLink: "https://github.com/GiovanneMedeiros/file-conversion-api",
-    category: "frontend",
-  },
-  {
-    title: "File Conversion API",
-    description:
-      "API desenvolvida para realizar conversão de arquivos entre diferentes formatos. O projeto utiliza arquitetura modular, filas assíncronas com Redis e processamento em background para lidar com tarefas de conversão de forma eficiente.",
-    technologies: ["Node.js", "Express", "Redis", "JavaScript", "REST API"],
-    image: fileConversionApiImage,
-    alt: "Código de API de conversão de arquivos",
-    demoLink: "",
-    githubLink: "https://github.com/GiovanneMedeiros/file-conversion-api",
-    category: "api",
   },
   {
     title: "MotorHub | Loja de Carros Premium",

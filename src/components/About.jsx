@@ -2,7 +2,7 @@ import CountUp from "./CountUp.jsx";
 import { projects } from "../data/projects.js";
 
 const STATS = [
-  { value: 7, suffix: "º", label: "semestre de Ciência da Computação" },
+  { value: 12, suffix: "/2026", label: "conclusão de Ciência da Computação" },
   { value: projects.length, suffix: "", label: "projetos publicados" },
 ];
 
@@ -17,8 +17,8 @@ export default function About() {
 
         <div className="about-grid">
           <p className="section-text">
-            Sou Giovanne Medeiros, estudante de Bacharelado em Ciência da
-            Computação (7º semestre), com foco em desenvolvimento full-stack.
+            Sou Giovanne Medeiros, formando em Ciência da Computação
+            (dezembro de 2026), com foco em desenvolvimento full-stack.
             Construo interfaces com React e TypeScript, APIs com Node.js e
             C#/.NET e uso PostgreSQL e Supabase para dados, com versionamento
             em Git e GitHub, testes e CI. Estou estudando Python e buscando

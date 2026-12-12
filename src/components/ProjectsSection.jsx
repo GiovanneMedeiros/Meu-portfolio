@@ -64,6 +64,7 @@ export default function ProjectsSection() {
               category={project.category}
               fallbackImage={project.fallbackImage}
               inDevelopment={project.inDevelopment}
+              privateCode={project.privateCode}
             />
           ))}
         </div>

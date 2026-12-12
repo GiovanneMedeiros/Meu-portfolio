@@ -24,6 +24,7 @@ export default function ProjectCard({
   category,
   fallbackImage,
   inDevelopment,
+  privateCode,
 }) {
   const cardRef = useRef(null);
 
@@ -97,7 +98,7 @@ export default function ProjectCard({
             </a>
           ) : (
             <span className="btn btn-small btn-disabled" aria-disabled="true">
-              GitHub em breve
+              {privateCode ? "Código privado" : "GitHub em breve"}
             </span>
           )}
 
