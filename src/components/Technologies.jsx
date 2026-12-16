@@ -7,7 +7,7 @@ const groups = [
   {
     title: "Back-end",
     icon: "{}",
-    items: ["C#", ".NET 8", "Node.js", "NestJS", "Express"],
+    items: ["C#", ".NET 8", "Python", "Node.js", "NestJS", "Express"],
   },
   {
     title: "BIM e automação",
@@ -24,12 +24,6 @@ const groups = [
     icon: "⚙",
     items: ["Git", "GitHub", "GitHub Actions", "xUnit", "VS Code"],
   },
-  {
-    title: "Estudando atualmente",
-    icon: "↻",
-    items: ["Python"],
-    learning: true,
-  },
 ];
 
 function handleMouseMove(event) {
@@ -45,7 +39,7 @@ export default function Technologies() {
         <p className="section-label">
           <span className="mono">02.</span> Tecnologias
         </p>
-        <h3 className="section-title">Stack principal e aprendizado contínuo</h3>
+        <h3 className="section-title">Stack principal</h3>
 
         <div className="skills-grid">
           {groups.map((group) => (

@@ -19,9 +19,9 @@ export default function About() {
           <p className="section-text">
             Sou Giovanne Medeiros, formando em Ciência da Computação
             (dezembro de 2026), com foco em desenvolvimento full-stack.
-            Construo interfaces com React e TypeScript, APIs com Node.js e
+            Construo interfaces com React e TypeScript, APIs com Node.js, Python e
             C#/.NET e uso PostgreSQL e Supabase para dados, com versionamento
-            em Git e GitHub, testes e CI. Estou estudando Python e buscando
+            em Git e GitHub, testes e CI. Estou buscando
             contribuir com um time de desenvolvimento enquanto amplio minhas
             habilidades técnicas.
           </p>

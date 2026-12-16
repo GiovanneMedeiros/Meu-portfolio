@@ -47,7 +47,7 @@ export default function Hero({ typedText }) {
           <p className="hero-description">
             Formando em Ciência da Computação (dez/2026) que constrói
             aplicações completas: interfaces responsivas com React e
-            TypeScript, APIs com Node.js e C#/.NET e bancos PostgreSQL.
+            TypeScript, APIs com Node.js, Python e C#/.NET e bancos PostgreSQL.
           </p>
 
           <div className="hero-actions">
@@ -92,21 +92,19 @@ export default function Hero({ typedText }) {
                   {"  "}stack: [<span className="t-str">"React"</span>,{" "}
                   <span className="t-str">"TS"</span>,{" "}
                   <span className="t-str">"Node"</span>,{" "}
+                  <span className="t-str">"Python"</span>,{" "}
                   <span className="t-str">"C#"</span>],
                 </span>
                 <span className="line" style={{ "--i": 4 }}>
-                  {"  "}aprendendo: [<span className="t-str">"Python"</span>],
-                </span>
-                <span className="line" style={{ "--i": 5 }}>
                   {"  "}abertoParaOportunidades: <span className="t-bool">true</span>,
                 </span>
-                <span className="line" style={{ "--i": 6 }}>
+                <span className="line" style={{ "--i": 5 }}>
                   {"}"};
                 </span>
-                <span className="line" style={{ "--i": 7 }}>
+                <span className="line" style={{ "--i": 6 }}>
                   <span className="t-comment">// pronto para contribuir 🚀</span>
                 </span>
-                <span className="line" style={{ "--i": 8 }}>
+                <span className="line" style={{ "--i": 7 }}>
                   <span className="t-prompt">$</span> npm run dev
                   <span className="cursor">▍</span>
                 </span>
