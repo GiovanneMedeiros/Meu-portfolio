@@ -33,7 +33,7 @@ export default function Contact() {
             >
               GitHub
             </a>
-            <a className="btn btn-ghost" href="mailto:giovannemedeiros22@gmail.com">
+            <a className="btn btn-ghost" href="mailto:giovannemedeiros20@gmail.com">
               Email
             </a>
           </div>

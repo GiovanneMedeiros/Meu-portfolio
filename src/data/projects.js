@@ -1,5 +1,5 @@
 import fileConverterWebImage from "../../assets/projects/file-converter-web.png";
-import motorHubHomeImage from "../../assets/projects/motorhub-home-thumb.png";
+import agendaSaudeImage from "../../assets/projects/agenda-saude.png";
 import ararasAcaiImage from "../../assets/projects/araras acai.png";
 import financeTrackImage from "../../assets/projects/finance track.png";
 import smartlocationImage from "../../assets/projects/smartlocation.png";
@@ -29,6 +29,17 @@ export const projects = [
     demoLink: "https://www.medlembre.com.br/",
     githubLink: "https://github.com/GiovanneMedeiros/MedLembre",
     category: ["frontend", "backend", "api"],
+  },
+  {
+    title: "AgendaSaúde | Análise de faltas em clínicas",
+    description:
+      "Importa agendas em CSV e Excel, trata e valida os dados e mostra em um painel onde as faltas de pacientes se concentram. SQL puro sobre SQLite, resumo para a operação com a API do Claude, testes automatizados e CI.",
+    technologies: ["Python", "pandas", "SQL", "Streamlit", "Claude API", "pytest", "GitHub Actions"],
+    image: agendaSaudeImage,
+    alt: "Painel do AgendaSaúde com taxa de falta, ocupação e gráficos de faltas",
+    demoLink: "",
+    githubLink: "https://github.com/GiovanneMedeiros/agenda-saude",
+    category: ["backend"],
   },
   {
     title: "BimFlow | Automações para Revit com IA",
@@ -75,19 +86,6 @@ export const projects = [
     githubLink: "https://github.com/GiovanneMedeiros/smartlocation",
     category: ["frontend", "backend"],
     inDevelopment: true,
-  },
-  {
-    title: "MotorHub | Loja de Carros Premium",
-    description:
-      "Plataforma para vitrine de carros premium com filtros de veículos, página de detalhes e CTA para contato.",
-    technologies: ["HTML", "CSS", "JavaScript"],
-    image: motorHubHomeImage,
-    fallbackImage:
-      "https://giovannemedeiros.github.io/loja-de-carros-MotorHub-/Mercedes%20Benz%20AMG%20G63.jpg",
-    alt: "Projeto MotorHub com cards de carros",
-    demoLink: "https://giovannemedeiros.github.io/loja-de-carros-MotorHub-/",
-    githubLink: "https://github.com/giovannemedeiros/loja-de-carros-MotorHub-",
-    category: "frontend",
   },
   {
     title: "Elisandra Miellis | Imóveis de Alto Padrão",

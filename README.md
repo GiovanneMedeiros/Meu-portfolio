@@ -93,19 +93,12 @@ Node.js • Express • JWT • REST API
 
 ---
 
-## MotorHub
+## AgendaSaúde
 
-Projeto frontend voltado para listagem e visualização de veículos, com foco em design moderno e experiência do usuário.
+Análise de faltas em consultas médicas com Python, pandas, SQL, Streamlit e a API do Claude.
 
-Tecnologias utilizadas:
-
-JavaScript • HTML • CSS
-
-GitHub
-https://github.com/giovannemedeiros/loja-de-carros-MotorHub-
-
-Demo
-https://giovannemedeiros.github.io/loja-de-carros-MotorHub-/index.html
+GitHub:
+https://github.com/GiovanneMedeiros/agenda-saude
 
 ## Elisandra Imóveis
 
@@ -162,4 +155,4 @@ LinkedIn
 https://www.linkedin.com/in/giovanne-medeiros/
 
 Email
-giovannemedeiros22@gmail.com
+giovannemedeiros20@gmail.com
