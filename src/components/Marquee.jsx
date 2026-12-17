@@ -10,6 +10,8 @@ const ITEMS = [
   "Supabase",
   "Node.js",
   "Python",
+  "SQL",
+  "Claude",
 ];
 
 export default function Marquee() {

@@ -17,7 +17,12 @@ const groups = [
   {
     title: "Dados",
     icon: "≡",
-    items: ["Supabase", "PostgreSQL", "Prisma", "Redis"],
+    items: ["SQL", "PostgreSQL", "SQLite", "Supabase", "Prisma", "Redis"],
+  },
+  {
+    title: "Inteligência artificial",
+    icon: "✦",
+    items: ["Claude", "Claude Code", "Claude API"],
   },
   {
     title: "Ferramentas",

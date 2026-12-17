@@ -20,8 +20,9 @@ export default function About() {
             Sou Giovanne Medeiros, formando em Ciência da Computação
             (dezembro de 2026), com foco em desenvolvimento full-stack.
             Construo interfaces com React e TypeScript, APIs com Node.js, Python e
-            C#/.NET e uso PostgreSQL e Supabase para dados, com versionamento
-            em Git e GitHub, testes e CI. Estou buscando
+            C#/.NET e uso SQL com PostgreSQL e Supabase para dados, com versionamento
+            em Git e GitHub, testes e CI. Uso IA (Claude e Claude Code) no dia a
+            dia para desenvolver, revisar e testar código. Estou buscando
             contribuir com um time de desenvolvimento enquanto amplio minhas
             habilidades técnicas.
           </p>

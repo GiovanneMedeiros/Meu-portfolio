@@ -47,7 +47,7 @@ export default function Hero({ typedText }) {
           <p className="hero-description">
             Formando em Ciência da Computação (dez/2026) que constrói
             aplicações completas: interfaces responsivas com React e
-            TypeScript, APIs com Node.js, Python e C#/.NET e bancos PostgreSQL.
+            TypeScript, APIs com Node.js, Python e C#/.NET, SQL com PostgreSQL e uso de IA (Claude) no dia a dia.
           </p>
 
           <div className="hero-actions">
